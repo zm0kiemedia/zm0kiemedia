@@ -14,10 +14,10 @@
 
 Ich bin ein leidenschaftlicher Entwickler mit Fokus auf moderne Web-Technologien und Discord-Bot-Entwicklung. Meine Projekte zeichnen sich durch sauberen Code, durchdachte Architektur und benutzerfreundliche Interfaces aus.
 
-- 🔭 Aktuell arbeite ich an **LawNet-Tickets** und **LawNet-Management**
-- 🌱 Ich lerne kontinuierlich neue Technologien und Best Practices
-- 💡 Ich liebe es, komplexe Probleme mit eleganten Lösungen zu bewältigen
-- 🎯 Mein Ziel: Robuste, skalierbare Anwendungen entwickeln
+- Aktuell arbeite ich an **LawNet** und meiner FiveM LSPD **Leitstelle**
+- Ich lerne kontinuierlich neue Technologien und Best Practices
+- Ich liebe es, komplexe Probleme mit eleganten Lösungen zu bewältigen
+- Mein Ziel: Robuste, skalierbare Anwendungen entwickeln
 
 ---
 
@@ -60,15 +60,21 @@ Ich bin ein leidenschaftlicher Entwickler mit Fokus auf moderne Web-Technologien
 
 ## 🎯 Aktuelle Projekte
 
-### 🎫 LawNet-Tickets
-Modernes Ticket-Management-System mit Discord-Integration
-- **Tech:** TypeScript, Node.js, Express, Discord.js
-- **Features:** Dashboard, Live-Feed, Webhook-Integration
+### 🚨 Leitstelle Commander V3 ⭐ *In Arbeit*
+Umfassendes Dispatch-Management-System für FiveM LSPD Roleplay
+- **Tech:** PHP, JavaScript, WebSockets, MySQL, Discord OAuth2
+- **Features:** 
+  - Echtzeit-Streifeneinteilung mit Drag & Drop
+  - Automatische Dienstzeiterfassung & Scoreboard
+  - Dispatch-Control mit Operator-Management
+  - Live-Dashboard mit WebSocket-Updates
+  - Admin-Panel mit erweiterten Berechtigungen
+  - Discord-Integration & SWAT-Operator-System
 
-### 🛡️ LawNet-Management
-Verwaltungssystem mit erweiterten Berechtigungen
-- **Tech:** TypeScript, Node.js, Express
-- **Features:** Admin-Panel, Rollen-Management
+### 🛡️ LawNet Verwaltungssysteme
+Umfassende Verwaltungsplattform mit Ticket-System und Management-Tools
+- **Tech:** TypeScript, Node.js, Express, Discord.js
+- **Features:** Ticket-Management, Admin-Panel, Rollen-Management, Dashboard, Live-Feed, Webhook-Integration
 
 ---
 
@@ -76,7 +82,9 @@ Verwaltungssystem mit erweiterten Berechtigungen
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
+[![Website](https://img.shields.io/badge/Website-dc2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zm0kie.de)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RhVECcSJ7k)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/zm0kie)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zm0kiemedia)
 
 </div>
