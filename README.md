@@ -1,29 +1,27 @@
-### Hey, I'm Paul (`@zm0kiemedia`)
+<div align="center">
 
-**Full-Stack Developer** & founder of **ZM0KIE Media**, based in Germany.  
-I build fast, clean web applications, real-time dashboards, and scalable backend & Discord systems — with a focus on clear architecture and refined user interfaces.
+<img src="./hero.svg" width="100%" alt="Paul (@zm0kiemedia) — Full-Stack Developer & Founder at ZM0KIE Media" />
 
-[Website](https://zm0kie.de) &nbsp;·&nbsp; [Discord](https://discord.gg/RhVECcSJ7k) &nbsp;·&nbsp; [Instagram](https://instagram.com/zm0kie)
+<br />
 
----
+<a href="https://zm0kie.de"><img src="https://img.shields.io/badge/Website-zm0kie.de-0b0e14?style=for-the-badge&logo=googlechrome&logoColor=ef4444&labelColor=131720" alt="Website" /></a>
+&nbsp;
+<a href="https://discord.gg/RhVECcSJ7k"><img src="https://img.shields.io/badge/Discord-Join_Server-0b0e14?style=for-the-badge&logo=discord&logoColor=ef4444&labelColor=131720" alt="Discord" /></a>
+&nbsp;
+<a href="https://instagram.com/zm0kie"><img src="https://img.shields.io/badge/Instagram-@zm0kie-0b0e14?style=for-the-badge&logo=instagram&logoColor=ef4444&labelColor=131720" alt="Instagram" /></a>
+&nbsp;
+<a href="https://github.com/zm0kiemedia/reforger_stats_webpanel"><img src="https://img.shields.io/badge/Open_Source-Reforger_Stats-0b0e14?style=for-the-badge&logo=github&logoColor=ef4444&labelColor=131720" alt="Reforger Stats Webpanel" /></a>
 
-#### Selected Work
+<br /><br />
 
-- **[ZM0KIE Media](https://zm0kie.de)** — Personal studio & web platform.
-- **Leitstelle Commander** — Real-time dispatch and operations management system with WebSocket live dashboards, drag-and-drop unit control, duty tracking, and Discord OAuth2.
-- **LawNet** — Modular administration and ticketing platform featuring role management, live feeds, webhooks, and deep Discord integration.
-- **[reforger_stats_webpanel](https://github.com/zm0kiemedia/reforger_stats_webpanel)** — Web panel for tracking and visualizing Arma Reforger server statistics.
+<img src="./projects.svg" width="100%" alt="Selected Work — ZM0KIE Media, Leitstelle Commander, LawNet, Reforger Stats Webpanel" />
 
----
+<br /><br />
 
-#### Stack
+<img src="./stack.svg" width="100%" alt="Tech Stack — Languages, Frameworks & Runtime, Infrastructure" />
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript` `Rust` `PHP` `HTML` `CSS` |
-| **Frameworks & Runtime** | `Node.js` `Vue` `Express` `Discord.js` `EJS` |
-| **Infrastructure & Tools** | `WebSockets` `MySQL` `Git` `Linux` `PM2` |
+<br /><br />
 
----
+<img src="./footer.svg" width="100%" alt="ZM0KIE Media · Germany" />
 
-<sub>Germany · Building things that are simple, fast, and reliable.</sub>
+</div>
