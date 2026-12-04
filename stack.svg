@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Section Header -->
+  <rect x="2" y="7" width="8" height="8" rx="2" fill="#dc2626"/>
+  <text x="18" y="15" fill="#8b949e" font-size="11.5" font-weight="600" letter-spacing="2" class="mono">TECH STACK</text>
+  <line x1="126" y1="11" x2="848" y2="11" stroke="#1f2633" stroke-width="1"/>
+
+  <!-- Column 1: Languages -->
+  <g transform="translate(0, 32)">
+    <rect x="1" y="1" width="271" height="184" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <text x="20" y="30" fill="#6e7681" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">LANGUAGES</text>
+
+    <!-- Row 1 -->
+    <rect x="20" y="46" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="62" r="3.5" fill="#3178c6"/>
+    <text x="45" y="66" fill="#e6edf3" font-size="12" font-weight="500" class="sans">TypeScript</text>
+
+    <rect x="140" y="46" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="62" r="3.5" fill="#f7df1e"/>
+    <text x="165" y="66" fill="#e6edf3" font-size="12" font-weight="500" class="sans">JavaScript</text>
+
+    <!-- Row 2 -->
+    <rect x="20" y="88" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="104" r="3.5" fill="#f97316"/>
+    <text x="45" y="108" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Rust</text>
+
+    <rect x="140" y="88" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="104" r="3.5" fill="#8b5cf6"/>
+    <text x="165" y="108" fill="#e6edf3" font-size="12" font-weight="500" class="sans">PHP</text>
+
+    <!-- Row 3 -->
+    <rect x="20" y="130" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="146" r="3.5" fill="#ef4444"/>
+    <text x="45" y="150" fill="#e6edf3" font-size="12" font-weight="500" class="sans">HTML5</text>
+
+    <rect x="140" y="130" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="146" r="3.5" fill="#38bdf8"/>
+    <text x="165" y="150" fill="#e6edf3" font-size="12" font-weight="500" class="sans">CSS3</text>
+  </g>
+
+  <!-- Column 2: Frameworks & Runtime -->
+  <g transform="translate(289, 32)">
+    <rect x="1" y="1" width="271" height="184" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <text x="20" y="30" fill="#6e7681" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">FRAMEWORKS &amp; RUNTIME</text>
+
+    <!-- Row 1 -->
+    <rect x="20" y="46" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="62" r="3.5" fill="#22c55e"/>
+    <text x="45" y="66" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Node.js</text>
+
+    <rect x="140" y="46" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="62" r="3.5" fill="#42b883"/>
+    <text x="165" y="66" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Vue</text>
+
+    <!-- Row 2 -->
+    <rect x="20" y="88" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="104" r="3.5" fill="#e6edf3"/>
+    <text x="45" y="108" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Express</text>
+
+    <rect x="140" y="88" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="104" r="3.5" fill="#5865f2"/>
+    <text x="165" y="108" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Discord.js</text>
+
+    <!-- Row 3 -->
+    <rect x="20" y="130" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="146" r="3.5" fill="#a3e635"/>
+    <text x="45" y="150" fill="#e6edf3" font-size="12" font-weight="500" class="sans">EJS</text>
+  </g>
+
+  <!-- Column 3: Infrastructure -->
+  <g transform="translate(578, 32)">
+    <rect x="1" y="1" width="271" height="184" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <text x="20" y="30" fill="#6e7681" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">INFRASTRUCTURE</text>
+
+    <!-- Row 1 -->
+    <rect x="20" y="46" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="62" r="3.5" fill="#dc2626"/>
+    <text x="45" y="66" fill="#e6edf3" font-size="12" font-weight="500" class="sans">WebSockets</text>
+
+    <rect x="140" y="46" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="62" r="3.5" fill="#38bdf8"/>
+    <text x="165" y="66" fill="#e6edf3" font-size="12" font-weight="500" class="sans">MySQL</text>
+
+    <!-- Row 2 -->
+    <rect x="20" y="88" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="104" r="3.5" fill="#f05032"/>
+    <text x="45" y="108" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Git</text>
+
+    <rect x="140" y="88" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="154" cy="104" r="3.5" fill="#eab308"/>
+    <text x="165" y="108" fill="#e6edf3" font-size="12" font-weight="500" class="sans">Linux</text>
+
+    <!-- Row 3 -->
+    <rect x="20" y="130" width="112" height="32" rx="8" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <circle cx="34" cy="146" r="3.5" fill="#a855f7"/>
+    <text x="45" y="150" fill="#e6edf3" font-size="12" font-weight="500" class="sans">PM2</text>
+  </g>
+</svg>

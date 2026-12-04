@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="308" viewBox="0 0 850 308" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Section Header -->
+  <rect x="2" y="7" width="8" height="8" rx="2" fill="#dc2626"/>
+  <text x="18" y="15" fill="#8b949e" font-size="11.5" font-weight="600" letter-spacing="2" class="mono">SELECTED WORK</text>
+  <line x1="152" y1="11" x2="848" y2="11" stroke="#1f2633" stroke-width="1"/>
+
+  <!-- Card 1: ZM0KIE Media -->
+  <g transform="translate(0, 32)">
+    <rect x="1" y="1" width="415" height="128" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <rect x="22" y="1" width="60" height="2" fill="#dc2626"/>
+    <text x="22" y="33" fill="#f0f6fc" font-size="16" font-weight="600" class="sans">ZM0KIE Media</text>
+    <rect x="329" y="17" width="66" height="22" rx="11" fill="#dc2626" fill-opacity="0.14" stroke="#dc2626" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="362" y="31.5" fill="#f87171" font-size="10" font-weight="600" text-anchor="middle" letter-spacing="0.8" class="mono">STUDIO</text>
+    <text x="22" y="59" fill="#8b949e" font-size="12.5" class="sans">Personal studio, brand identity &amp; web presence</text>
+    <text x="22" y="77" fill="#8b949e" font-size="12.5" class="sans">at zm0kie.de — focused on clean digital products.</text>
+    <!-- Tech Pills -->
+    <rect x="22" y="94" width="46" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="45" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">Vue</text>
+    <rect x="76" y="94" width="84" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="118" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">TypeScript</text>
+    <rect x="168" y="94" width="76" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="206" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">zm0kie.de</text>
+  </g>
+
+  <!-- Card 2: Leitstelle Commander -->
+  <g transform="translate(433, 32)">
+    <rect x="1" y="1" width="415" height="128" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <rect x="22" y="1" width="60" height="2" fill="#dc2626"/>
+    <text x="22" y="33" fill="#f0f6fc" font-size="16" font-weight="600" class="sans">Leitstelle Commander</text>
+    <rect x="313" y="17" width="82" height="22" rx="11" fill="#dc2626" fill-opacity="0.14" stroke="#dc2626" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="354" y="31.5" fill="#f87171" font-size="10" font-weight="600" text-anchor="middle" letter-spacing="0.8" class="mono">REAL-TIME</text>
+    <text x="22" y="59" fill="#8b949e" font-size="12.5" class="sans">Live dispatch &amp; operations platform with drag &amp; drop</text>
+    <text x="22" y="77" fill="#8b949e" font-size="12.5" class="sans">unit control, duty tracking, and Discord OAuth2.</text>
+    <!-- Tech Pills -->
+    <rect x="22" y="94" width="46" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="45" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">PHP</text>
+    <rect x="76" y="94" width="86" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="119" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">WebSockets</text>
+    <rect x="170" y="94" width="58" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="199" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">MySQL</text>
+  </g>
+
+  <!-- Card 3: LawNet -->
+  <g transform="translate(0, 176)">
+    <rect x="1" y="1" width="415" height="128" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <text x="22" y="33" fill="#f0f6fc" font-size="16" font-weight="600" class="sans">LawNet</text>
+    <rect x="315" y="17" width="80" height="22" rx="11" fill="#161b22" stroke="#2b3445" stroke-width="1"/>
+    <text x="355" y="31.5" fill="#c9d1d9" font-size="10" font-weight="600" text-anchor="middle" letter-spacing="0.8" class="mono">PLATFORM</text>
+    <text x="22" y="59" fill="#8b949e" font-size="12.5" class="sans">Modular management &amp; ticketing suite featuring</text>
+    <text x="22" y="77" fill="#8b949e" font-size="12.5" class="sans">role-based access, live feeds &amp; webhook automation.</text>
+    <!-- Tech Pills -->
+    <rect x="22" y="94" width="84" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="64" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">TypeScript</text>
+    <rect x="114" y="94" width="66" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="147" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">Node.js</text>
+    <rect x="188" y="94" width="84" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="230" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">Discord.js</text>
+  </g>
+
+  <!-- Card 4: Reforger Stats Webpanel -->
+  <g transform="translate(433, 176)">
+    <rect x="1" y="1" width="415" height="128" rx="14" fill="#0b0e14" stroke="#1f2633" stroke-width="1.2"/>
+    <text x="22" y="33" fill="#f0f6fc" font-size="16" font-weight="600" class="sans">Reforger Stats Webpanel</text>
+    <rect x="303" y="17" width="92" height="22" rx="11" fill="#161b22" stroke="#2b3445" stroke-width="1"/>
+    <text x="349" y="31.5" fill="#c9d1d9" font-size="10" font-weight="600" text-anchor="middle" letter-spacing="0.8" class="mono">OPEN SOURCE</text>
+    <text x="22" y="59" fill="#8b949e" font-size="12.5" class="sans">Public web dashboard for tracking and visualizing</text>
+    <text x="22" y="77" fill="#8b949e" font-size="12.5" class="sans">Arma Reforger server &amp; player statistics.</text>
+    <!-- Tech Pills -->
+    <rect x="22" y="94" width="84" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="64" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">JavaScript</text>
+    <rect x="114" y="94" width="76" height="22" rx="6" fill="#131720" stroke="#232b3a" stroke-width="1"/>
+    <text x="152" y="108.5" fill="#c9d1d9" font-size="10.5" text-anchor="middle" class="mono">Web Panel</text>
+  </g>
+</svg>
